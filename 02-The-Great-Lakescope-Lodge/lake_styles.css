@@ -1,0 +1,210 @@
+﻿/* lake_styles.css */
+
+@charset "utf-8";
+/*
+   New Perspectives on HTML5 and CSS3, 7th Edition
+   Tutorial 2
+   Case Problem 4
+   
+   Great Lakescape Lodge Style Sheet
+*/
+@font-face {
+   font-family: 'DobkinPlain'; 
+   src: url('DobkinPlain.ttf') format('truetype');
+   font-weight: normal; 
+   font-style: normal; 
+}
+@font-face {
+   font-family: 'cac_champagne';
+   src: url('cac_champagne.ttf') format('truetype');
+   font-weight: normal;
+   font-style: normal;
+}
+* {
+   margin: 0;
+   padding: 0;
+   box-sizing: border-box;
+}
+
+body {
+   font-family: "Georgia", serif;
+   background-color: #f5f5dc;
+   color: #333;
+   line-height: 1.6;
+}
+
+/* Header Styles */
+header img {
+   width: 100%;
+   height: auto;
+   display: block;
+   margin: 0; 
+   padding: 0; 
+   border: none; 
+}
+
+
+header nav {
+   background-color: #784a78;
+   padding: 10px 0;
+   width: 100%; 
+   margin: 0; 
+   box-sizing: border-box;
+}
+
+header nav ul {
+   list-style: none;
+   margin: 0 auto; 
+   padding: 0;
+   text-align: center;
+   max-width: 1200px; 
+}
+
+header nav ul li {
+   display: inline-block;
+   margin: 0 15px;
+}
+
+header nav ul li a {
+   text-decoration: none;
+   color: #ffffff;
+   font-weight: bold;
+   transition: color 0.3s;
+}
+
+header nav ul li a:hover {
+   color: #784a78;
+}
+
+.welcome-section h1 {
+   font-family: "DobkinPlain", cursive;
+   font-size: 3.0rem;
+   color: #fff;
+   text-shadow: 2px 2px 4px rgba(0,0,0,0.7);
+   margin-bottom: 20px;
+}
+/* Main Container */
+.main-container {
+   display: flex;
+   min-height: 800px;
+   width: 100%;
+   padding: 0;
+   box-sizing: border-box;
+}
+
+.main-content {
+   flex: 3;
+   background-color: #2b2b2b;
+   color: #fff;
+   padding: 15px;
+   border-right: 1px solid #444;
+}
+
+.sidebar {
+   flex: 1;
+   background-color: #6b486b;
+   color: #fff;
+   padding: 15px;
+   font-size: 0.95em;
+}
+
+/* Welcome Section */
+.welcome-section img {
+   float: left;
+   width: 411px;
+   height: 300sspx;
+   margin-right: 20px;
+}
+
+.welcome-section p {
+   margin-bottom: 15px;
+   line-height: 1.8;
+}
+
+/* Notes & Events */
+.notes, .events {
+   display: inline-block;
+   vertical-align: top; 
+   width: 45%; 
+   margin: 10px;
+   padding: 20px;
+   border: 1px solid #a07a7a;
+   background-color: #f8c4c4; 
+   color: #fff; 
+   font-family: "Arial", sans-serif;
+   border-radius: 8px;
+   text-align: left;
+}
+
+
+
+.notes h1,
+.events h1 {
+   font-size: 1.5em;
+   font-weight: bold;
+   color: #fff; 
+   text-align: center;
+   margin-bottom: 15px;
+   
+}
+
+.events {
+   background-color: #e6d9b5; 
+}
+
+
+.sidebar .section {
+   margin-bottom: 30px;
+}
+
+.sidebar h2 {
+   margin-top: 0;
+   margin-bottom: 10px;
+   font-size: 2.0em;
+   font-style: italic;
+   color: #fff;
+   padding-bottom: 5px;
+   font-family: 'cac_champagne', cursive;
+
+}
+.sidebar .section ul li a {
+   color: #999; 
+}
+
+.sidebar ul {
+   list-style: none;
+   margin: 10px 0;
+   padding-left: 0;
+}
+
+.sidebar ul li {
+   margin: 5px 0;
+}
+
+.sidebar a {
+   color: #fff;
+   text-decoration: none;
+   transition: color 0.3s ease;
+}
+
+
+
+/* Blockquote */
+blockquote {
+   margin: 20px 0;
+   font-style: italic;
+   color: #D38BD4;
+   padding: 15px;
+   font-size: 1.1em;
+}
+
+/* Footer */
+footer {
+   text-align: center;
+   padding: 15px;
+   background-color: #4d464e !important;
+   color: #fff;
+   font-size: 0.9em;
+   margin-top: 20px;
+   width: 100%;
+}
